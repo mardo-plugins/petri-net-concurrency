@@ -1,0 +1,35 @@
+{
+  "api": 1,
+  "id": "mardo.petri-net-concurrency",
+  "name": "Petri Net Studio",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Simulate weighted Petri nets, trace shortest deadlocks and audit liveness, coverability and exact token invariants offline.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.mdown",
+    "*.mdx"
+  ],
+  "permissions": [],
+  "commands": [
+    {
+      "id": "petri.audit",
+      "title": "Petri Net · Audit and draw"
+    },
+    {
+      "id": "petri.graph",
+      "title": "Petri Net · Show reachability graph"
+    },
+    {
+      "id": "petri.step",
+      "title": "Petri Net · Fire a transition…"
+    },
+    {
+      "id": "petri.reset",
+      "title": "Petri Net · Reset simulation"
+    }
+  ]
+}
